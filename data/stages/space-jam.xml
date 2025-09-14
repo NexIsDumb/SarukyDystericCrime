@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosX="600" startCamPosY="130" folder="stages/spaceJam#3/" zoom="0.55" name="space-jam">
+	<sprite x="-320" scroll="0.3" sprite="SPACE1" y="-220" type="none" scale="1.5" name="lsd"/>
+	<sprite x="115.81910090435" scroll="0.4" sprite="PLAN2" y="-336.701962517475" type="none" scale="0.9" name="planet"/>
+	<sprite x="-945.412119437382" scroll="0.5" sprite="EARTH3" y="-483.517033491443" type="none" name="earth"/>
+	<sprite x="-495.675610490899" scroll="0.6" sprite="ORANG4" y="-700" type="none" scale="1.5" name="fog"/>
+	<sprite x="-500" sprite="GROUND5" y="-850" type="none" scale="1.7" name="lebron"/>
+	<girlfriend x="252.859241821874" scroll="1" y="-260.426866019728"/>
+	<dad x="-257.971532790839" y="-334.54925825646"/>
+	<boyfriend x="870" y="-307.044385340209"/>
+	<sprite scrolly="0.8" x="-500" sprite="BLUR7" y="-840" type="none" scale="1.8" scrollx="0.9" name="wall" zoomfactor="0.75"/>
+</stage>

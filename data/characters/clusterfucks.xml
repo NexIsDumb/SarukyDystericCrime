@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-character>
+<!-- Made with WizardMantis's Character Converter on https://codename-engine.com/ -->
+<character sprite="Clusterfucks" x="-353" y="-30" icon="gf" color="#a5c84d">
+	<anim name="danceLeft" anim="idle" x="-230" y="-9" indices="1..12"/>
+	<anim name="danceRight" anim="idle" x="-230" y="-9" indices="13..24"/>
+	<anim name="click" anim="click" x="-232" y="-9"/>
+</character>
